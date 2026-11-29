@@ -71,48 +71,6 @@ const servicePages = {
         ctaTitle: 'Add AI Capability Without Building a Separate Team',
         ctaParagraphs: ['You do not need to connect every tool or automate every process at once.', 'Vaforus can work alongside your business to deliver a focused integration, gather feedback, and support the next iteration.', 'Let us discuss which workflow would benefit from practical AI support.']
     },
-    "lead-generation-outbound-sales": {
-        coverImage: '/images/cover-lead-generation-outbound-sales.jpg',
-        "title": "Lead Generation & Outbound Sales",
-        "seoTitle": "Lead Generation & Sales Outsourcing Services | Vaforus",
-        "description": "Outsource lead generation and outbound sales to Vaforus. We build prospect lists, manage outreach, and support your sales pipeline with a dedicated remote team.",
-        "headline": "Sending more cold emails isn't the goal. Getting positive responses and meetings is.",
-        "intro": [
-            "Many businesses struggle with outbound because the setup isn't built properly. Poor targeting, weak prospect lists, generic messaging, inconsistent follow-ups, and low response rates can quickly turn outbound into a waste of time and money.",
-            "Vaforus helps businesses build and manage a consistent outbound sales system focused on generating conversations and qualified meetings.",
-            "Our team handles the research, prospecting, list building, outreach, follow-ups, and day-to-day campaign management while our internal team supervises the process."
-        ],
-        "capabilitiesTitle": "What We Can Help With",
-        "capabilities": [
-            "B2B lead generation",
-            "ICP and prospect research",
-            "Lead list building and qualification",
-            "Cold email campaigns",
-            "Personalized outbound messaging",
-            "Follow-up sequences",
-            "Email campaign management",
-            "Response handling",
-            "Appointment setting",
-            "Outbound campaign optimization"
-        ],
-        "sections": [
-            {
-                "title": "Build a Solid Outbound System",
-                "paragraphs": [
-                    "Getting one meeting from outbound isn't enough.",
-                    "Your business needs a repeatable system that consistently puts the right prospects into conversations with your sales team.",
-                    "We focus on improving the parts that influence results: targeting the right companies, reaching the right people, delivering relevant messaging, following up consistently, and learning from campaign performance."
-                ]
-            }
-        ],
-        "ctaTitle": "An Outbound Team Without the In-House Cost",
-        "ctaParagraphs": [
-            "Building an outbound team means hiring researchers, lead generation specialists, copywriters, and sales development representatives, then managing the entire process internally.",
-            "Vaforus handles that work as an outsourced project.",
-            "You get a team working as an extension of your sales operation without having to build and supervise the entire outbound function yourself.",
-            "The goal isn't more emails. It's more positive responses, qualified conversations, and meetings."
-        ]
-    },
     "social-media-management": {
         coverImage: '/images/cover-social-media-management.jpg',
         "title": "Social Media Management",
