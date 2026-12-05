@@ -34,10 +34,20 @@ const faqSchema = {
     }))
 }
 
+// Tells Google the site's name, so search results show "Vaforus" instead of "vaforus.com".
+// Google only reads this from the homepage. Keep `name` the same as og:site_name and the Organization name.
+const websiteSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Vaforus',
+    url: 'https://vaforus.com/',
+}
+
 export default async function Home() {
-    
+
     return (
         <div className='home-page'>
+            <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
             <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
             <section>
                 <Hero />

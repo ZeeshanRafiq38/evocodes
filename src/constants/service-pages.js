@@ -1,28 +1,4 @@
 const servicePages = {
-    'app-development': {
-        coverImage: '/images/cover-app-development.jpg',
-        title: 'App Development',
-        seoTitle: 'Mobile App Development Outsourcing | Vaforus',
-        description: 'Outsource iOS and Android app development to Vaforus. Get product planning, mobile development, integrations, and ongoing support from a managed team.',
-        headline: 'Bring your app idea to life without building a development department.',
-        intro: [
-            'Building an app involves more than writing code. Your business needs clear user journeys, dependable functionality, testing, and a plan for keeping the product useful after launch.',
-            'Vaforus provides outsourced mobile app development for businesses creating a new product or improving an existing application.',
-            'Our developers work alongside your business while our internal team coordinates delivery, feedback, and quality.'
-        ],
-        capabilitiesTitle: 'Our App Development Services',
-        capabilities: ['Product discovery and feature planning', 'iOS and Android app development', 'Cross-platform mobile applications', 'Interactive prototypes and MVP development', 'API and third-party integrations', 'User accounts and authentication', 'App testing and performance improvements', 'App store submission support', 'Maintenance and ongoing updates'],
-        sections: [{
-            title: 'Build Around the People Who Will Use Your App',
-            paragraphs: [
-                'An effective app makes a specific task easier. We start by understanding your users, the problems they face, and the features that matter most.',
-                'From the first release to later improvements, we agree on priorities and keep you involved through feedback and progress updates.',
-                'Our team considers usability, device compatibility, and maintainability throughout development so the product can evolve with your business.'
-            ]
-        }],
-        ctaTitle: 'Your Product. A Team to Help Build It.',
-        ctaParagraphs: ['You do not need to recruit and coordinate separate mobile developers to move your idea forward.', 'Vaforus manages the agreed development work as an extension of your team, from an initial release to ongoing product support.', 'Tell us what your app needs to do. We will help define the next step.']
-    },
     'ui-ux-graphic-design': {
         coverImage: '/images/cover-ui-ux-graphic-design.jpg',
         title: 'UI/UX & Graphic Design',
