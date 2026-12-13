@@ -10,6 +10,8 @@ const titlesFor = hrefs => hrefs.map(href => services.find(service => service.hr
 const serviceChipGroups = [
     { label: 'Development & Design', titles: titlesFor(['/services/web-development-outsourcing', '/services/app-development', '/services/ui-ux-graphic-design', '/services/ai-integrations']) },
     { label: 'Marketing & Sales', titles: titlesFor(['/services/seo-outsourcing', '/services/lead-generation-outbound-sales', '/services/social-media-management', '/services/email-marketing', '/services/digital-advertising']) },
+    // Products are not services, so they are listed by name. Each label must also be allowed by the server.
+    { label: 'Products', titles: ['Food Delivery System'] },
 ]
 
 const Check = ({ className }) => (
@@ -176,9 +178,9 @@ export default function ContactForm() {
                 <Label htmlFor='contact-message'>Message</Label>
                 <textarea id='contact-message' rows={5} disabled={sending} maxLength={MESSAGE_MAX} value={form.message} onChange={e => update('message', e.target.value)}
                     aria-invalid={!!errors.message} aria-describedby={errors.message ? 'contact-message-error contact-message-hint' : 'contact-message-hint'}
-                    placeholder='Tell us about your business, the work you want to outsource, and any timelines.'
+                    placeholder='Tell us about your business, what you need help with, and any timelines.'
                     className={`${fieldClass(errors.message)} resize-y min-h-[140px]`} />
-                <div className='mt-1.5 flex items-start justify-between gap-4'>
+                <div className='mt-1.5 flex items-baseline justify-between gap-4'>
                     <ErrorText id='contact-message-error' message={errors.message} />
                     {!errors.message && <p id='contact-message-hint' className='text-sm text-light'>The more detail you share, the better we can help.</p>}
                     <span aria-live='polite' className={`ml-auto shrink-0 text-xs tabular-nums ${form.message.length > MESSAGE_MAX * 0.9 ? 'text-primary' : 'text-light'}`}>{form.message.length}/{MESSAGE_MAX}</span>

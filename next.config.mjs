@@ -7,6 +7,8 @@ const nextConfig = (phase) => ({
             { source: '/services/seo-content', destination: '/services/seo-outsourcing', permanent: true },
             { source: '/services/seo-outsourcing-services', destination: '/services/seo-outsourcing', permanent: true },
             { source: '/services/web-development', destination: '/services/web-development-outsourcing', permanent: true },
+            // Temporary: /products becomes a listing page once there is a second product.
+            { source: '/products', destination: '/products/food-delivery-system', permanent: false },
         ]
     },
     images : {

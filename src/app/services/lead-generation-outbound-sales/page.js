@@ -172,9 +172,8 @@ export default function LeadGenerationPage() {
                     <p className={darkEyebrow}>Managed outbound team</p>
                     <h1 className='page-title max-w-[24ch]'>Lead Generation Outsourcing That Fills Your Calendar, Not Just Your Inbox</h1>
                     <p className='service-hook mt-5 max-w-3xl font-clash'>Your sales team was hired to sell, not to spend Monday morning building prospect lists.</p>
-                    <div className='mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center'>
+                    <div className='mt-8 flex flex-col items-start gap-3'>
                         <CallButton />
-                        <span className='text-sm text-gray-300'>{app.ctaNote}</span>
                     </div>
                 </div>
             </section>
@@ -294,7 +293,6 @@ export default function LeadGenerationPage() {
                             </div>
                             <p className='mt-6 font-semibold text-secondary'>Get the meetings. Skip the hiring.</p>
                             <CallButton className='mt-8' />
-                            <p className='mt-3 text-sm text-light'>{app.ctaNote}</p>
                         </div>
                     </FadeOnScroll>
                 </div>
@@ -539,9 +537,8 @@ export default function LeadGenerationPage() {
                             <p>At Vaforus, we first understand your business and outbound objectives before defining the right lead generation outsourcing scope and level of support.</p>
                             <p className='font-semibold text-secondary'>After all, you shouldn&apos;t have to pay for an outbound operation built around requirements you don&apos;t actually have.</p>
                         </div>
-                        <div className='mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center'>
+                        <div className='mt-8 flex flex-col items-start gap-3'>
                             <CallButton />
-                            <span className='text-sm text-light'>{app.ctaNote}</span>
                         </div>
                     </div>
                 </div>
@@ -571,7 +568,6 @@ export default function LeadGenerationPage() {
                             <p className='mt-4 text-gray-200'>You don&apos;t need to have your entire outbound strategy figured out before speaking with us.</p>
                             <p className='mt-2 text-gray-200'>Let&apos;s discuss your target audience, sales goals, and where your current prospecting process is falling short.</p>
                             <CallButton className='mt-8' />
-                            <p className='mt-3 text-sm text-gray-300'>{app.ctaNote}</p>
                         </div>
                         <div className='mt-6'><Link href='/#services' className='text-sm underline underline-offset-4 hover:text-white'>Explore all services</Link></div>
                     </FadeOnScroll>

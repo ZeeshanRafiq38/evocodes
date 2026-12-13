@@ -45,7 +45,6 @@ export default function Clients() {
                             </div>
                             <CalendlyWidget height={620} />
                             <p className='text-center text-sm text-light pt-3 pb-1'>
-                                {app.ctaNote} ·{' '}
                                 <a href={app.discoveryCallUrl} target='_blank' rel='noopener noreferrer' className='link-grow text-primary font-medium'>Open in Calendly</a>
                             </p>
                         </div>

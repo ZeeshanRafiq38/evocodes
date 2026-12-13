@@ -12,9 +12,16 @@ const navLinks = [
         path : '/#services'
     } ,
     {
+        id : 7 ,
+        name : 'Products' ,
+        path : '/products/food-delivery-system'
+    } ,
+    {
         id : 3 ,
         name : 'Portfolio' ,
-        path : '/#portfolio'
+        path : '/#portfolio' ,
+        group : 'company' ,
+        description : 'Selected projects we have delivered'
     } ,
     {
         id : 4 ,
@@ -37,7 +44,17 @@ const navLinks = [
     } ,
 ]
 
-// Desktop navbar folds About Us and Locations into "Company"; Contact Us stays directly visible.
+// Desktop navbar folds About Us, Portfolio and Locations into "Company"; Contact Us stays directly visible.
 export const companyLinks = navLinks.filter(link => link.group === 'company')
+
+// Desktop navbar shows these under a "Products" hover dropdown. Add new products here.
+export const productLinks = [
+    {
+        name : 'Craveship' ,
+        path : '/products/food-delivery-system' ,
+        description : 'Food delivery system: website, admin and apps' ,
+        icon : '/images/products/craveship/icon.svg'
+    } ,
+]
 
 export default navLinks;

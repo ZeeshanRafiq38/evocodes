@@ -47,50 +47,6 @@ const servicePages = {
         ctaTitle: 'Add AI Capability Without Building a Separate Team',
         ctaParagraphs: ['You do not need to connect every tool or automate every process at once.', 'Vaforus can work alongside your business to deliver a focused integration, gather feedback, and support the next iteration.', 'Let us discuss which workflow would benefit from practical AI support.']
     },
-    "social-media-management": {
-        coverImage: '/images/cover-social-media-management.jpg',
-        "title": "Social Media Management",
-        "seoTitle": "Social Media Management Services | Vaforus",
-        "description": "Outsource social media management to Vaforus. Our remote team handles content, scheduling, publishing, and day-to-day social media execution.",
-        "headline": "Your business may not get customers from social media today. That doesn't mean you can afford to disappear.",
-        "intro": [
-            "For many startups and growing businesses, social media is an expensive channel to build internally. Hiring a social media manager, designer, copywriter, and content team can be difficult to justify when inbound leads and immediate revenue are still limited.",
-            "But stopping completely creates another problem.",
-            "People notice when a business has no presence.",
-            "Consistent social media activity helps your business build brand awareness, demonstrate expertise, stay visible, and give potential customers something to discover when they come across your company."
-        ],
-        "capabilitiesTitle": "What We Can Help With",
-        "capabilities": [
-            "Social media strategy",
-            "Content calendars",
-            "Social media posts",
-            "Copywriting",
-            "Graphic design",
-            "Content creation",
-            "Scheduling and publishing",
-            "Brand awareness content",
-            "Ongoing social media management",
-            "Performance monitoring"
-        ],
-        "sections": [
-            {
-                "title": "Vaforus Makes Social Media More Practical",
-                "paragraphs": [
-                    "Instead of hiring and managing an entire inbound marketing team, Vaforus handles your social media as an outsourced project.",
-                    "Our designers, copywriters, and social media specialists work together to plan, create, schedule, and publish content while our internal team manages the project and maintains quality."
-                ]
-            }
-        ],
-        "ctaTitle": "Show Up Consistently Without Building a Team",
-        "ctaParagraphs": [
-            "Social media rarely produces an overnight return, especially for a new business.",
-            "The value comes from showing up consistently, building recognition, communicating what you do, and creating a presence that compounds over time.",
-            "You shouldn't have to hire an entire team just to make that happen.",
-            "Vaforus gives you the people and execution you need while handling the project internally.",
-            "You get consistent social media management without the cost and management burden of building an in-house team.",
-            "Start showing up. We'll handle the work behind it."
-        ]
-    },
     "email-marketing": {
         coverImage: '/images/cover-email-marketing.jpg',
         "title": "Email Marketing",

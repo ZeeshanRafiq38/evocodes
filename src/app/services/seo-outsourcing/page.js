@@ -128,9 +128,8 @@ export default function SeoOutsourcingPage() {
                     <p className='mb-4 text-sm font-semibold uppercase tracking-[.14em] text-[#FFDCBE]'>Managed SEO team</p>
                     <h1 className='page-title max-w-[24ch]'>SEO Outsourcing Services That Turn Search Into Leads and Revenue</h1>
                     <p className='service-hook mt-5 max-w-3xl font-clash'>Your search visibility shouldn&apos;t depend on how much time you have left after running your business.</p>
-                    <div className='mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center'>
+                    <div className='mt-8 flex flex-col items-start gap-3'>
                         <a href={app.discoveryCallUrl} target='_blank' rel='noopener noreferrer' className={callClass}>{app.ctaLabel}</a>
-                        <span className='text-sm text-gray-300'>{app.ctaNote}</span>
                     </div>
                 </div>
             </section>
@@ -321,7 +320,6 @@ export default function SeoOutsourcingPage() {
                         </div>
                         <p className='mt-6 font-semibold text-white'>Build a stronger search presence without building another department.</p>
                         <a href={app.discoveryCallUrl} target='_blank' rel='noopener noreferrer' className={`${callClass} mt-8`}>{app.ctaLabel}</a>
-                        <p className='mt-3 text-sm text-gray-300'>{app.ctaNote}</p>
                         <div className='mt-6'><Link href='/#services' className='text-sm underline underline-offset-4 hover:text-white'>Explore all services</Link></div>
                     </FadeOnScroll>
                 </div>

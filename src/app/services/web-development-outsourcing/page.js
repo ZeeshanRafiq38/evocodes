@@ -78,9 +78,8 @@ export default function WebDevelopmentPage() {
                     <h1 className='page-title max-w-[24ch]'>Web Development Outsourcing Services Without the Cost of Another Full-Time Hire</h1>
                     <p className='service-hook mt-5 max-w-3xl font-clash'>Your website shouldn&apos;t become another task on your to-do list.</p>
                     <p className='mt-5 max-w-2xl text-gray-200'>Get a managed development team to build, improve, and maintain your website—without hiring full-time developers or coordinating multiple freelancers.</p>
-                    <div className='mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center'>
+                    <div className='mt-8 flex flex-col items-start gap-3'>
                         <a href={app.discoveryCallUrl} target='_blank' rel='noopener noreferrer' className={callClass}>{app.ctaLabel}</a>
-                        <span className='text-sm text-gray-300'>{app.ctaNote}</span>
                     </div>
                 </div>
             </section>
@@ -213,7 +212,6 @@ export default function WebDevelopmentPage() {
                         </div>
                         <p className='mt-6 font-semibold text-white'>Get the development work done without adding another full-time hire.</p>
                         <a href={app.discoveryCallUrl} target='_blank' rel='noopener noreferrer' className={`${callClass} mt-8`}>{app.ctaLabel}</a>
-                        <p className='mt-3 text-sm text-gray-300'>{app.ctaNote}</p>
                         <div className='mt-6'><Link href='/#services' className='text-sm underline underline-offset-4 hover:text-white'>Explore all services</Link></div>
                     </FadeOnScroll>
                 </div>

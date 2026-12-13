@@ -1,5 +1,5 @@
 import logo from '@/assets/svgs/logo.svg'
-import navLinks from '@/constants/nav.constants'
+import navLinks, { productLinks } from '@/constants/nav.constants'
 import Link from 'next/link'
 import React from 'react'
 import NavContainer from './NavContainer'
@@ -27,7 +27,7 @@ const Navbar = () => {
                         {
                             navLinks?.filter(item => item.group !== 'company' && item.path !== '/blogs' && item.path !== '/contact').map(item => (
                                 <li key={item.id} className='nav-link'>
-                                    {item.name === 'Services' ? <ServicesDropdown /> : <NavLink href={item.path}>{item.name}</NavLink>}
+                                    {item.name === 'Services' ? <ServicesDropdown /> : item.name === 'Products' ? <CompanyDropdown label='Products' links={productLinks} /> : <NavLink href={item.path}>{item.name}</NavLink>}
                                 </li>
                             ))
                         }

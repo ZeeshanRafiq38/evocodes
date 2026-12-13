@@ -150,9 +150,8 @@ export default function AppDevelopmentPage() {
                     <p className={darkEyebrow}>Managed app team</p>
                     <h1 className='page-title max-w-[24ch]'>App Development Outsourcing Services That Turn Your Vision Into a Working App</h1>
                     <p className='service-hook mt-5 max-w-3xl font-clash'>Your app idea shouldn&apos;t become another full-time job.</p>
-                    <div className='mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center'>
+                    <div className='mt-8 flex flex-col items-start gap-3'>
                         <CallButton />
-                        <span className='text-sm text-gray-300'>{app.ctaNote}</span>
                     </div>
                 </div>
             </section>
@@ -401,7 +400,6 @@ export default function AppDevelopmentPage() {
                         <p className='mt-5 text-xl text-white'>Your product needs room to move.</p>
                         <p className='mx-auto mt-4 max-w-3xl text-gray-200'>Need an MVP, a new app, or extra capacity? Our app development outsourcing services can help define the team and scope. Let&apos;s discuss the work. Vaforus can organize execution while you focus on the business.</p>
                         <CallButton className='mt-8' />
-                        <p className='mt-3 text-sm text-gray-300'>{app.ctaNote}</p>
                         <p className='mt-4 text-sm text-gray-200'>Prefer to write to us? <Link href='/contact' className='font-semibold underline underline-offset-4 hover:text-white'>Send us a message</Link></p>
                         <div className='mt-6'><Link href='/#services' className='text-sm underline underline-offset-4 hover:text-white'>Explore all services</Link></div>
                     </FadeOnScroll>
