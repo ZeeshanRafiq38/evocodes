@@ -51,6 +51,8 @@ export const companyLinks = navLinks.filter(link => link.group === 'company')
 export const productLinks = [
     {
         name : 'Craveship' ,
+        // Footer link text: the page's main keyword, which also helps search.
+        label : 'Food Delivery System' ,
         path : '/products/food-delivery-system' ,
         description : 'Food delivery system: website, admin and apps' ,
         icon : '/images/products/craveship/icon.svg'

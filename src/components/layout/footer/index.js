@@ -2,7 +2,7 @@ import React from 'react'
 import CircleGradientSvg from './CircleGradientSvg'
 import Image from 'next/image'
 import logoWhite from '@/assets/svgs/logoWhite.svg'
-import navLinks from '@/constants/nav.constants'
+import navLinks, { productLinks } from '@/constants/nav.constants'
 import services from '@/constants/services.constants'
 import Link from 'next/link'
 import socialLinks from '@/constants/socialLinks.constants';
@@ -15,7 +15,7 @@ const linkClass = 'link-grow text-gray-200 hover:text-white'
 const Footer = () => {
     return (
         <div className='site-footer relative bg-secondary text-pure overflow-hidden md:pt-20 sm:pt-12 pt-10 pb-8 px-5 xl:px-0'>
-            <div className='container mx-auto relative z-10 grid gap-10 md:grid-cols-2 xl:grid-cols-[1.3fr_0.8fr_1.3fr_1.2fr]'>
+            <div className='container mx-auto relative z-10 grid gap-10 md:grid-cols-2 xl:grid-cols-[1.3fr_0.8fr_1.3fr_1fr_1.2fr]'>
                 <div>
                     <Image src={logoWhite} alt='Vaforus' className='sm:w-[200px] w-[150px] h-auto' />
                     <p className='mt-6 text-gray-100 max-w-[300px]'>No empty promises, just results that speak for themselves.</p>
@@ -35,7 +35,7 @@ const Footer = () => {
                     <h2 className={headingClass}>Company</h2>
                     <ul className="mt-3 flex flex-col text-sm">
                         {
-                            navLinks?.filter(item => !['Services', 'Contact Us'].includes(item.name)).map(item => (
+                            navLinks?.filter(item => !['Services', 'Products', 'Contact Us'].includes(item.name)).map(item => (
                                 <li key={item.id}>
                                     <Link href={item.path}><span className={linkClass}>{item.name}</span></Link>
                                 </li>
@@ -50,6 +50,18 @@ const Footer = () => {
                             services.map(item => (
                                 <li key={item.href}>
                                     <Link href={item.href}><span className={linkClass}>{item.title}</span></Link>
+                                </li>
+                            ))
+                        }
+                    </ul>
+                </nav>
+                <nav aria-label='Products'>
+                    <h2 className={headingClass}>Products</h2>
+                    <ul className="mt-3 flex flex-col text-sm">
+                        {
+                            productLinks.map(item => (
+                                <li key={item.path}>
+                                    <Link href={item.path}><span className={linkClass}>{item.label || item.name}</span></Link>
                                 </li>
                             ))
                         }
