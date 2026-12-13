@@ -36,7 +36,7 @@ const services = [
         description: 'Build prospect lists, manage outreach, and support your outbound sales process with dedicated specialists.'
     },
     {
-        title: 'Social Media Management',
+        title: 'Social Media Outsourcing',
         href: '/services/social-media-management',
         tagline: 'Content calendars & daily posting',
         description: 'Keep your social channels active with consistent content, scheduling, and day-to-day management.'

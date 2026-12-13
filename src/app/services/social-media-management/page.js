@@ -182,7 +182,7 @@ export default function SocialMediaManagementPage() {
                                     <p className='font-semibold text-secondary'>Our team handles content execution and day-to-day management, while our internal team oversees communication, coordination, and quality.</p>
                                 </div>
                             </div>
-                            <ServiceTools title='Social Media Management' />
+                            <ServiceTools title='Social Media Outsourcing' />
                         </div>
                     </FadeOnScroll>
 
