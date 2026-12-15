@@ -10,6 +10,7 @@ import ProductIcon from '@/components/products/ProductIcon'
 import { BrowserFrame, PhoneFrame } from '@/components/products/DeviceFrame'
 import ThemeCompare from '@/components/products/ThemeCompare'
 import CountUp from '@/components/products/CountUp'
+import HeroVideo from '@/components/products/HeroVideo'
 
 const PAGE_URL = `https://vaforus.com${p.path}`
 const baseMetadata = pageMetadata(p.seoTitle, p.seoDescription, p.path)
@@ -40,6 +41,17 @@ const schema = [
             priceCurrency: 'USD',
             description: plan.tagline,
         })),
+    },
+    {
+        '@context': 'https://schema.org',
+        '@type': 'VideoObject',
+        name: p.video.title,
+        description: p.video.description,
+        thumbnailUrl: [`https://vaforus.com${p.heroBanner}`, `https://i.ytimg.com/vi/${p.video.youtubeId}/maxresdefault.jpg`],
+        uploadDate: p.video.uploadDate,
+        duration: p.video.duration,
+        embedUrl: `https://www.youtube.com/embed/${p.video.youtubeId}`,
+        contentUrl: `https://www.youtube.com/watch?v=${p.video.youtubeId}`,
     },
     {
         '@context': 'https://schema.org',
@@ -167,7 +179,7 @@ export default function FoodDeliverySystemPage() {
                     </SlideOnScroll>
                     <SlideOnScroll direction='right' delay={0.15}>
                         <div className='relative'>
-                            <Image src={p.heroBanner} alt={`${p.name} food delivery system with white-label food delivery app`} width={1280} height={720} priority sizes='(min-width: 1024px) 50vw, 100vw' className='h-auto w-full rounded-3xl border border-white/10 shadow-[0_24px_60px_rgba(0,0,0,0.35)]' />
+                            <HeroVideo videoId={p.video.youtubeId} title={p.video.title} poster={p.heroBanner} posterAlt={`${p.name} food delivery system with white-label food delivery app`} />
                             <div className='absolute -bottom-6 left-6 flex gap-3'>
                                 {p.appIcons.map((src, i) => (
                                     <SlideOnScroll key={src} direction='bottom' delay={0.35 + i * 0.1}>

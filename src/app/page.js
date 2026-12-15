@@ -40,7 +40,7 @@ const websiteSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Vaforus',
-    url: 'https://vaforus.com/',
+    url: 'https://vaforus.com',
 }
 
 export default async function Home() {

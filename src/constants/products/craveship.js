@@ -13,6 +13,14 @@ export const craveship = {
     // Shown beside the website screens, where the assistant first appears.
     assistant: { name: 'Meet Bitey', text: "The AI ordering assistant, in the customer's own language." },
     heroBanner: `${IMG}/hero-banner.jpg`,
+    // Demo video in the hero. uploadDate and duration (ISO 8601) feed the VideoObject schema.
+    video: {
+        youtubeId: 'dEx1Bi7k-v0',
+        title: 'Launch Your Own Food Delivery App in 7 Days | Craveship White-Label Platform Demo',
+        description: 'A walkthrough of the Craveship food delivery system: the ordering website, admin console, and the customer, store and rider apps working together on one order.',
+        uploadDate: '2026-12-08T07:02:35-08:00',
+        duration: 'PT1M35S',
+    },
     ogImage: `${IMG}/og-image.jpg`,
     appIcons: [`${IMG}/icon-teal.webp`, `${IMG}/icon-cyan.webp`, `${IMG}/icon-dark.webp`],
 
