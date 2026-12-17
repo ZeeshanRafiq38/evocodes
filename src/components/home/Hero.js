@@ -21,7 +21,7 @@ export default function Hero() {
                         Discover how Vaforus business process outsourcing services can save you time and money.
                     </p>
                     <p className='hero-reveal hero-reveal-2 mt-6 max-w-[620px] border-l-[3px] border-primary pl-5 text-[15px] sm:text-base leading-[1.7] text-[#cbd2dc] text-pretty'>
-                        Vaforus is a BPO company for growing businesses and startups focused on <strong className='font-semibold text-white'>front-office work</strong>. We take on the work that attracts and serves customers: websites and apps, SEO, social media, advertising, email and lead generation. <strong className='font-semibold text-white'>One fully managed team, with each project supervised by the founder.</strong>
+                        Vaforus is a BPO company for growing businesses and startups focused on front-office work. We take on the work that attracts and serves customers: websites and apps, SEO, social media, advertising, email and lead generation. <strong className='font-semibold text-white'>One fully managed team, with each project supervised by the founder.</strong>
                     </p>
                     <div className='hero-reveal hero-reveal-3 mt-7 flex flex-col items-stretch gap-4 sm:flex-row sm:flex-wrap sm:items-center'>
                         <a href={app.discoveryCallUrl} target='_blank' rel='noopener noreferrer' className='btn-primary px-6 py-4 font-medium'>{app.ctaLabel}</a>
