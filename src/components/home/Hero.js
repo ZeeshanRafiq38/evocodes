@@ -34,12 +34,12 @@ export default function Hero() {
                         <Image src='/images/hero.png' alt='The Vaforus team at work' fill priority quality={70} sizes='(min-width: 1024px) 480px, (min-width: 640px) 560px, 100vw' className='object-cover object-[60%_40%]' />
                     </div>
 
-                    <div className='absolute right-3 top-3 flex flex-col rounded-2xl bg-white/95 px-4 py-3 text-secondary shadow-[0_24px_50px_rgba(0,0,0,0.3)] sm:px-5 lg:-right-7 lg:top-4'>
+                    <div className='absolute right-3 top-3 hidden flex-col sm:flex rounded-2xl bg-white/95 px-4 py-3 text-secondary shadow-[0_24px_50px_rgba(0,0,0,0.3)] sm:px-5 lg:-right-7 lg:top-4'>
                         <strong className='font-clash text-3xl sm:text-[34px] font-semibold leading-none text-primary'>9</strong>
                         <span className='mt-1 text-xs sm:text-[13px] text-gray-600'>services, one team</span>
                     </div>
 
-                    <div className='absolute bottom-8 left-3 flex items-center gap-3 rounded-2xl bg-white/95 px-4 py-3 text-secondary shadow-[0_24px_50px_rgba(0,0,0,0.3)] sm:bottom-28 lg:-left-12 lg:bottom-36 xl:bottom-28'>
+                    <div className='absolute bottom-8 left-3 hidden items-center sm:flex gap-3 rounded-2xl bg-white/95 px-4 py-3 text-secondary shadow-[0_24px_50px_rgba(0,0,0,0.3)] sm:bottom-28 lg:-left-12 lg:bottom-36 xl:bottom-28'>
                         <Image src='/images/team/uzair-rasheed.jpg' alt='Uzair Rasheed, founder of Vaforus' width={52} height={52} className='h-11 w-11 sm:h-[52px] sm:w-[52px] rounded-full border-2 border-primary object-cover object-top' />
                         <div>
                             <small className='block text-[11px] font-bold uppercase tracking-[0.08em] text-primary'>Founder-led</small>
