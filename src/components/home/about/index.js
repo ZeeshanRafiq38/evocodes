@@ -8,11 +8,11 @@ import Link from 'next/link'
 import team from '@/constants/team.constants'
 
 const benefits = [
-    { icon: '↓', title: 'Lower operating costs', text: 'Reduce operating costs with skilled remote professionals, without salaries, workspace, benefits, and other full-time hiring costs.' },
-    { icon: '◎', title: 'One team, not five freelancers', text: 'Your work is managed through one dedicated remote team at Vaforus instead of you coordinating several contractors.' },
-    { icon: '★', title: 'Founder-led supervision', text: 'Leadership stays involved in every project to maintain standards and accountability.' },
-    { icon: '⇄', title: 'Flexible outsourcing', text: 'Outsource one function, several services, or ongoing day-to-day tasks and scale your team up or down as your needs change.' },
-    { icon: '↗', title: 'Global remote talent', text: 'Access specialists and skilled professionals beyond your local hiring market.' },
+    { icon: '↓', title: 'Lower operating costs', text: 'Reduce operating costs with skilled remote professionals, without salaries, workspace, benefits and other full-time hiring costs. Scope and fees are agreed before work begins.' },
+    { icon: '◎', title: 'One team, not five freelancers', text: 'Your work is managed through one coordinated team at Vaforus instead of you finding, briefing and following up with several contractors. One point of contact keeps related tasks aligned.' },
+    { icon: '★', title: 'Founder-led supervision', text: 'Leadership stays involved in every project to maintain standards and accountability. The founder stays close to requirements, priorities and communication.' },
+    { icon: '⇄', title: 'Flexible outsourcing', text: 'Delegate one function, several services or ongoing day-to-day tasks, then scale the scope up or down as your needs change. Start with a defined project and expand into recurring support when the workload calls for it.' },
+    { icon: '↗', title: 'Global remote talent', text: 'Access specialists beyond your local hiring market. Our remote delivery model gives your business access to development, marketing and sales skills without needing to recruit each role locally.' },
 ]
 
 const stats = [
@@ -32,7 +32,7 @@ const About = () => {
                             More Support.<span className='block'>Less Hiring Overhead.</span>
                         </h2>
                         <p className='mt-5 max-w-xl text-base sm:text-lg leading-relaxed text-gray-300'>
-                            Vaforus is an outsourcing company for startups, small businesses and growing companies that need dedicated remote teams across marketing, sales and development.
+                            Vaforus is an outsourcing company for startups, small businesses and growing companies that need support across marketing, sales and development. As an outsourcing partner, we coordinate the people and delivery behind the work, so you can add capability without taking on every recruitment and management task.
                         </p>
                     </SlideOnScroll>
                     <ul className='mt-8 grid sm:grid-cols-2 gap-x-8 gap-y-6'>

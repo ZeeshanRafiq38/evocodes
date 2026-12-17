@@ -1,49 +1,53 @@
+// Homepage FAQs. Also feed the FAQPage schema on the homepage.
 const faqsData = [
     {
-        question: "What business services can I outsource to Vaforus?",
-        answer: "You can outsource web development, app development, UI/UX and graphic design, AI integrations, SEO and content, lead generation and outbound sales, social media management, email marketing, and digital advertising. We coordinate the specialists and manage delivery, so you work with one team."
+        question: "What are business process outsourcing services?",
+        answer: "Business process outsourcing (BPO) is when a company hands a business function to an external provider instead of hiring for every role in-house. The model can cover internal work such as payroll and accounting, or customer-facing work such as marketing, sales and web development. Vaforus provides this support for small firms."
     },
     {
-        question: "Can I start with one service instead of hiring a full team?",
-        answer: "Yes. You can start with a single project, an ongoing service, or a multi-service team, and change the arrangement as your needs grow."
+        question: "What is the difference between front-office and back-office BPO?",
+        answer: "Front-office BPO covers customer-facing work such as websites, apps, SEO, social media, advertising, email and lead generation. Internal functions include payroll, bookkeeping, data entry and HR. Vaforus focuses on front-office work, helping businesses build, market and sell their products through one coordinated team."
     },
     {
-        question: "Who manages the work, and how will I stay informed?",
-        answer: "Vaforus manages the work through one coordinated team under founder-led supervision. Ongoing services include regular progress updates, so you always know what is being worked on."
+        question: "What business tasks can a small business outsource to Vaforus?",
+        answer: "A small business can hand off web development, app development, AI integrations, UI/UX and graphic design, SEO, social media management, email marketing, lead generation, outbound sales and digital advertising to Vaforus. You can begin with one service, then add related work as your priorities and workload change."
     },
     {
-        question: "Can Vaforus work with our existing team and tools?",
-        answer: "Yes. Our remote specialists work in the tools your business already uses, from HubSpot and Klaviyo to Figma, Google Ads and Meta Ads, and they can support your existing team. We follow your access and confidentiality requirements."
+        question: "How much do BPO services cost?",
+        answer: "The cost of business process outsourcing depends on the work, deliverables and level of ongoing support required. A defined project is scoped and quoted before it begins, while recurring services are agreed according to the monthly workload. Vaforus discusses your requirements on a free 15-minute discovery call and confirms fees and timelines before work starts."
     },
     {
-        question: "How are pricing, timelines, and results agreed on?",
-        answer: "Fees and timelines depend on scope and are agreed before any work starts. Projects include milestones and review points, and ongoing services include regular progress updates, so results are easy to check along the way."
+        question: "Is outsourcing cheaper than hiring an in-house team?",
+        answer: "Outsourcing can reduce operating costs because you do not take on the full-time salaries, benefits, workspace and recruitment involved in hiring several specialists. Vaforus can coordinate development, marketing and sales work through one managed arrangement, with scope reviewed as needs change."
     },
     {
-        question: "What are business outsourcing services?",
-        answer: "Business outsourcing services let you hand day-to-day work, such as web and app development or digital marketing and sales, to an outside team instead of hiring in-house. With Vaforus, that work is handled by dedicated remote specialists and managed under one team."
+        question: "How is a BPO company different from hiring freelancers?",
+        answer: "A freelancer usually handles an individual skill, while your business remains responsible for briefing, coordinating and reviewing separate people. A managed outsourcing company provides a managed service with specialists, a point of contact and oversight of delivery. At Vaforus, founder-led supervision helps keep work aligned without making you manage several contractors."
     },
     {
-        question: "What is a dedicated remote team?",
-        answer: "A dedicated remote team is a group of skilled professionals who work on your business from a distance and are coordinated by one provider. At Vaforus, you get the development, marketing and sales skills you need under founder-led supervision, without recruiting, salaries or workspace costs."
+        question: "How do I choose the right BPO provider?",
+        answer: "Look for relevant work samples, a clear written scope, agreed fees and timelines, a named point of contact and an accountable delivery process. Ask how the provider supervises specialists, shares progress and handles feedback. Start with a clearly defined project if you want to assess communication and execution before expanding the relationship."
     },
     {
-        question: "How do I get started outsourcing with Vaforus?",
-        answer: "Book a free 15-minute discovery call. We learn about your business and the work you need done, define the scope, build your team, and manage the work from there."
+        question: "Is it safe to outsource to a team in Pakistan?",
+        answer: "Working with an offshore outsourcing provider can be practical when responsibilities, access permissions and communication expectations are clear. Vaforus is based in Pakistan and works remotely with businesses in other markets. Before work begins, agree on the scope, tools, access levels, confidentiality requirements and ownership terms in writing."
     },
     {
-        question: "Is outsourcing cheaper than hiring in-house?",
-        answer: "It can reduce your operating costs, because you avoid salaries, workspace, benefits and other full-time hiring costs. Exact fees depend on the scope and are agreed before any work starts."
+        question: "Who owns the work Vaforus produces?",
+        answer: "Ownership, handover requirements and usage rights should be set out in the written proposal or agreement before work begins. The agreement should clarify what files, accounts, code, designs and content will be delivered, and when access or ownership transfers. Ask us to confirm the terms for your specific project before approving the scope."
     },
     {
-        question: "Is outsourcing a good fit for small businesses and startups?",
-        answer: "Yes. Small businesses and startups often need development, marketing and sales skills at the same time, without the time or budget to hire for each. You can start with one project or service and scale your team up or down as your needs change."
+        question: "How quickly can you start?",
+        answer: "The start date for an engagement depends on the services required, project scope, team availability and the access or information needed from your business. After a free discovery call, Vaforus can define the work and provide a proposed timeline. Work begins once the scope, fees, responsibilities and start arrangements have been agreed."
     },
     {
-        question: "How do I choose an outsourcing company?",
-        answer: "Look for a clear scope with fees agreed before work starts, one point of contact, and experienced supervision of the people doing the work. At Vaforus, a founder supervises every engagement and one team manages delivery."
+        question: "Can I outsource just one service?",
+        answer: "Yes. You can begin with a single project or one ongoing service, such as a website build, SEO support or email marketing. If your needs expand, you can add related services or move to a multi-service arrangement. There is no need to outsource every function at once."
     },
-];
+    {
+        question: "What does Vaforus not do?",
+        answer: "Vaforus focuses on front-office BPO: development, marketing and sales work that helps businesses attract and serve customers. We do not provide services such as payroll, accounting, bookkeeping, HR or inbound call center support. Businesses needing those functions should work with a specialist provider."
+    },
+]
 
-
-module.exports = faqsData;
+export default faqsData

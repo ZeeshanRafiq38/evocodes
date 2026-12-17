@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import LegalPage from '@/components/legal/LegalPage'
-import app from '@/constants/app.constants'
 import pageMetadata from '@/utils/pageMetadata'
 
 export const metadata = pageMetadata(
@@ -101,7 +100,7 @@ const sections = [
         id: 'contact',
         title: 'Contact us',
         content: (
-            <p>For questions about these terms, email <a href={`mailto:${app.email}`}>{app.email}</a>.</p>
+            <p>For questions about these terms, contact us through <Link href='/contact'>our contact page</Link>.</p>
         ),
     },
 ]

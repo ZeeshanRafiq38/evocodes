@@ -1,4 +1,5 @@
 import React from 'react'
+import Link from 'next/link'
 import { ServicesShapeRightSvg, ServicesShapLeftSvg } from '@/assets/svgs'
 import SlideOnScroll from '@/components/global/SlideOnScroll'
 import ServiceCard from './ServiceCard'
@@ -16,7 +17,10 @@ const groups = [
     },
 ]
 
-const Services = ({ shapes = true }) => {
+const linkClass = 'font-medium text-primary underline underline-offset-4 hover:text-primary-hover'
+
+// `links` adds the homepage paragraph that links to every service page (kept off location pages to avoid repeated copy).
+const Services = ({ shapes = true, links = false }) => {
     return (
         <div className='relative overflow-hidden px-3'>
                 <div className='section container mx-auto relative z-10'>
@@ -27,7 +31,7 @@ const Services = ({ shapes = true }) => {
                             What Can We Take Off Your Plate?
                         </h3>
                         <p className='sub-text'>
-                            Choose the expertise you need and outsource business tasks across development, marketing and sales. We coordinate the specialists and manage delivery.
+                            Choose the expertise you need through business process outsourcing services across development, marketing and sales. Vaforus coordinates specialists and manages delivery through one team.
                         </p>
                     </header>
                     </SlideOnScroll>
@@ -44,6 +48,13 @@ const Services = ({ shapes = true }) => {
                             </div>
                         </div>
                     ))}
+
+                    {/* Supporting copy: one contextual link to each service page. */}
+                    {links && <SlideOnScroll direction='bottom'>
+                        <p className='mx-auto mt-14 max-w-4xl text-center leading-[1.8] text-gray-600'>
+                            For website projects, explore <Link href='/services/web-development-outsourcing' className={linkClass}>web development outsourcing</Link> and ongoing web development outsourcing. For mobile products, consider <Link href='/services/app-development' className={linkClass}>app development outsourcing</Link>. Our team can also provide <Link href='/services/ai-integrations' className={linkClass}>AI integration services</Link> and <Link href='/services/ui-ux-graphic-design' className={linkClass}>UI/UX design outsourcing</Link>. On the growth side, Vaforus supports <Link href='/services/seo-outsourcing' className={linkClass}>SEO outsourcing</Link> and ongoing SEO outsourcing, <Link href='/services/social-media-management' className={linkClass}>social media management outsourcing</Link>, <Link href='/services/email-marketing' className={linkClass}>email marketing outsourcing</Link>, <Link href='/services/lead-generation-outbound-sales' className={linkClass}>lead generation outsourcing</Link> and outbound sales outsourcing, as well as <Link href='/services/digital-advertising' className={linkClass}>PPC and digital advertising outsourcing</Link>. Each service can be scoped on its own or coordinated with related work.
+                        </p>
+                    </SlideOnScroll>}
                 </div>
 
             {

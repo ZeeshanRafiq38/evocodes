@@ -56,7 +56,6 @@ const organizationSchema = {
     name: 'Vaforus',
     url: 'https://vaforus.com',
     logo: 'https://vaforus.com/web-app-manifest-512x512.png',
-    email: app.email,
     telephone: app.contactForCall,
     address: { '@type': 'PostalAddress', addressLocality: 'Multan', addressCountry: 'PK' },
     sameAs: socialLinks.map(link => link.url),

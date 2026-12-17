@@ -1,4 +1,4 @@
-import { BookSvg, EmailSvg, PhoneSvg } from '@/assets/svgs'
+import { BookSvg, PhoneSvg, WhatsAppSvg } from '@/assets/svgs'
 import Loader from '@/components/global/Loader'
 import AllLocations from '@/components/locations/AllLocations'
 import app from '@/constants/app.constants';
@@ -41,13 +41,13 @@ const Locations = () => {
                         </div>
 
                         <div className='bg-gray-100 bg-[image:var(--card-gradient)] md:border-x-2 border-x-pure md:rounded-none rounded-lg p-4'>
-                            <a href={`mailto:${app.email}`}>
+                            <a href={app.whatsappUrl} target='_blank' rel='noopener noreferrer'>
                                 <div className='flex items-center gap-4'>
-                                    <EmailSvg className='md:w-[50px] w-[30px] text-secondary' />
-                                    <h4 className='md:text-xl sm:text-lg text-base font-semibold text-secondary'>EMAIL US</h4>
+                                    <span className='shrink-0 md:w-[50px] w-[30px] text-secondary [&>svg]:h-auto [&>svg]:w-full'><WhatsAppSvg /></span>
+                                    <h4 className='md:text-xl sm:text-lg text-base font-semibold text-secondary'>WHATSAPP US</h4>
                                 </div>
                                 <p className='md:ml-[66px] ml-[46px] break-words'>
-                                    {app.email}
+                                    Chat with us
                                 </p>
                             </a>
                         </div>

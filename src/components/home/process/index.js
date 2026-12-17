@@ -13,7 +13,7 @@ const Process = () => {
                             From First Call to Managed Delivery
                         </h2>
                         <p className='sub-text'>
-                            From understanding your needs to managing delivery, Vaforus keeps the entire business outsourcing process clear and accountable.
+                            From understanding your needs to managing delivery, Vaforus keeps the entire business process outsourcing process clear and accountable. We agree on the work, responsibilities and review process before starting.
                         </p>
                     </header>
                     <div className='md:mt-12 mt-8'>

@@ -1,6 +1,6 @@
 import LegalPage from '@/components/legal/LegalPage'
 import CookieSettingsButton from '@/components/legal/CookieSettingsButton'
-import app from '@/constants/app.constants'
+import Link from 'next/link'
 import pageMetadata from '@/utils/pageMetadata'
 
 export const metadata = pageMetadata(
@@ -9,7 +9,8 @@ export const metadata = pageMetadata(
     '/privacy-policy'
 )
 
-const email = <a href={`mailto:${app.email}`}>{app.email}</a>
+// Privacy requests go through the contact form (no public email address).
+const email = <Link href='/contact'>our contact page</Link>
 
 const sections = [
     {
@@ -18,7 +19,7 @@ const sections = [
         content: (
             <>
                 <p>This policy explains how Vaforus (&ldquo;Vaforus&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) handles personal information when you visit vaforus.com, book a call, or contact us about our outsourcing and remote team services.</p>
-                <p>For any privacy question or request, contact us at {email}.</p>
+                <p>For any privacy question or request, contact us through {email}.</p>
             </>
         ),
     },
@@ -155,7 +156,7 @@ const sections = [
                     <li>Receive a copy in a portable format.</li>
                     <li>Withdraw consent at any time, where we rely on consent.</li>
                 </ul>
-                <p>To make a request, email {email}. We will respond within the time required by applicable law. If you are in the UK or EU, you can also complain to your local data protection authority, such as the Information Commissioner&apos;s Office in the UK.</p>
+                <p>To make a request, contact us through {email}. We will respond within the time required by applicable law. If you are in the UK or EU, you can also complain to your local data protection authority, such as the Information Commissioner&apos;s Office in the UK.</p>
             </>
         ),
     },
@@ -184,7 +185,7 @@ const sections = [
         id: 'contact',
         title: 'Contact us',
         content: (
-            <p>For any question about this policy or your personal information, email {email}.</p>
+            <p>For any question about this policy or your personal information, contact us through {email}.</p>
         ),
     },
 ]

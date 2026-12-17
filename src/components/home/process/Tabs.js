@@ -12,7 +12,7 @@ const steps = [
         icon: DiscoverCallSvg,
         image: '/images/call.png',
         alt: 'Discovery call with a client',
-        text: 'On your free discovery call, we learn about your business, the work you need completed, and the areas where your existing team needs support. We discuss your goals, priorities, and the services we can manage for you.',
+        text: 'On your free discovery call, we learn about your business, the work you need completed and where your existing team needs support. We discuss your goals and priorities. If you need a single deliverable or ongoing front-office outsourcing, we use the conversation to understand the scope before recommending a practical next step.',
     },
     {
         name: 'Define the Scope',

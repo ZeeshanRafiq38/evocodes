@@ -4,7 +4,6 @@ import Link from "next/link";
 const info = [
     { label : 'Phone' , value : app.contactNo , href : `tel:${app.contactForCall}` } ,
     { label : 'WhatsApp' , value : 'Chat with us' , href : app.whatsappUrl , external : true } ,
-    { label : 'Email' , value : app.email , href : `mailto:${app.email}` } ,
     { label : 'Office' , value : app.officeAddress , href : '/locations/multan-pakistan' , internal : true } ,
     { label : 'Working Hours' , value : '8AM GMT to 9PM GMT' } ,
 ]

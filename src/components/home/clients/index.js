@@ -3,6 +3,7 @@ import CalendlyWidget from '@/components/global/CalendlyWidget'
 import app from '@/constants/app.constants'
 import team from '@/constants/team.constants'
 import Image from 'next/image'
+import Link from 'next/link'
 
 const expectations = ['Understand your priorities and current workload', 'Identify which services fit', 'See if there\'s a good fit for working together']
 
@@ -15,7 +16,7 @@ export default function Clients() {
                         <p className='home-eyebrow !text-orange-200 mb-4'>Start with a conversation</p>
                         <h2 className='section-heading !text-white'>Tell Us Where Your Team Needs Support</h2>
                         <p className='text-base sm:text-lg leading-relaxed text-gray-200 mt-5 max-w-xl'>
-                            Share your goals, the work taking up your time, and where you need extra expertise. We&apos;ll discuss which services fit and what working together could look like.
+                            Share your goals, the work taking up your time and where you need extra expertise. Vaforus can help you assess which services fit your priorities and whether one project, an ongoing service or a multi-service team makes sense. We&apos;ll discuss your requirements and agree on a practical next step.
                         </p>
                         <h3 className='mt-8 font-clash text-lg font-semibold'>In 15 minutes, we&apos;ll:</h3>
                         <ul className='mt-4 space-y-3'>
@@ -29,7 +30,7 @@ export default function Clients() {
                         <p className='mt-8 text-sm text-gray-300'>
                             Prefer chatting first?{' '}
                             <a href={app.whatsappUrl} target='_blank' rel='noopener noreferrer' className='link-grow text-orange-200 font-medium'>Message us on WhatsApp</a>
-                            {' '}or email <a href={`mailto:${app.email}`} className='link-grow text-orange-200 font-medium break-all'>{app.email}</a>
+                            {' '}or <Link href='/contact' className='link-grow text-orange-200 font-medium'>send us a message</Link>.
                         </p>
                     </SlideOnScroll>
                     <SlideOnScroll direction='right' className='min-w-0'>

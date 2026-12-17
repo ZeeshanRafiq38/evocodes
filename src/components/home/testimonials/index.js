@@ -91,7 +91,7 @@ const Testimonials = ({ className = '', category }) => {
                         <p className='home-eyebrow mb-4'>Client reviews</p>
                         <h2 className='section-heading mx-auto'>What Clients Say</h2>
                         <p className='sub-text'>
-                            {category ? 'What clients have said about this work, shown as written.' : 'Feedback from clients across our services, shown as written.'}
+                            {category ? 'What clients have said about this work, shown as written.' : 'Read feedback from clients who have worked with Vaforus across development, design, marketing and sales. Their comments reflect their experience of working with our team.'}
                         </p>
                     </header>
                 </SlideOnScroll>

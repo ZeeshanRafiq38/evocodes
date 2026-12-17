@@ -16,7 +16,6 @@ const icon = path => (
 )
 
 const contactItems = [
-    { label: 'Email', value: app.email, href: `mailto:${app.email}`, icon: icon(<><rect x='3' y='5' width='18' height='14' rx='2' /><path d='m3 7 9 6 9-6' /></>) },
     { label: 'Phone', value: app.contactNo, href: `tel:${app.contactForCall}`, icon: icon(<path d='M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2' />) },
     { label: 'WhatsApp', value: 'Chat with us', href: app.whatsappUrl, external: true, icon: icon(<path d='M4 20l1.3-3.9A8 8 0 1 1 8 19z' />) },
     { label: 'Office', value: app.officeAddress, icon: icon(<><path d='M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z' /><circle cx='12' cy='10' r='2.5' /></>) },

@@ -9,26 +9,26 @@ export const engagementModels = [
         name: 'Single Project',
         summary: 'A defined piece of work with a clear scope and finish line.',
         includes: ['Agreed scope and deliverables', 'Milestones and review points', 'Fees agreed before work starts'],
-        example: 'A website build, an app MVP, or a campaign setup',
+        example: 'A website build, an app MVP or a campaign setup.',
     },
     {
         name: 'Ongoing Service',
         summary: 'One function handled for you, month after month.',
         includes: ['A dedicated specialist on the work', 'Regular progress updates', 'Scope reviewed as your needs change'],
-        example: 'SEO, social media, or email marketing',
+        example: 'SEO, social media or email marketing.',
     },
     {
         name: 'Multi-Service Team',
         summary: 'Several services coordinated under one dedicated remote team.',
         includes: ['One point of contact', 'Specialists across development, marketing and sales', 'Founder-led supervision'],
-        example: 'A website, SEO, and outbound sales running together',
+        example: 'A website, SEO and outbound sales running together.',
     },
 ]
 
 // Fair comparison: freelancers and in-house hires get credit where it is due.
 // value: true = advantage, false = drawback, null = depends.
 export const comparison = {
-    columns: ['Freelancers', 'In-house hire', 'Vaforus'],
+    columns: ['Freelancers', 'In-house', 'Vaforus'],
     rows: [
         {
             label: 'Recruiting and interviewing',
@@ -52,7 +52,7 @@ export const comparison = {
         },
         {
             label: 'Knows your business day to day',
-            cells: [{ value: null, text: 'Varies by person' }, { value: true, text: 'Yes, works only for you' }, { value: true, text: 'Yes, through one dedicated remote team' }],
+            cells: [{ value: null, text: 'Varies by person' }, { value: true, text: 'Yes, works only for you' }, { value: true, text: 'Yes, through one coordinated team' }],
         },
     ],
 }
